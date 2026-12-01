@@ -3,6 +3,13 @@
 Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 ## Pending
+- [ ] https://in.linkedin.com/jobs/view/consultant-%E2%80%93-planning-and-finance-management-technical-support-unit-at-path-4455705978 | PATH | Consultant – Planning and Finance Management, Technical Support Unit
+- [ ] https://in.linkedin.com/jobs/view/business-finance-manager-at-otavo-ai-4496026572 | Otavo.ai | Business Finance Manager
+- [ ] https://in.linkedin.com/jobs/view/solution-intelligence-analyst-%C2%A0banking-deposits-sql-python-at-mantriai-4496028364 | MantriAI | Solution Intelligence Analyst- Banking (Deposits, SQL & Python)
+- [ ] https://in.linkedin.com/jobs/view/sr-specialist-fp-a-at-outscale-partners-4494545743 | Outscale Partners | Sr Specialist FP&A
+- [ ] https://in.linkedin.com/jobs/view/analyst-senior-analyst-pricing-financial-operations-at-d-e-shaw-india-private-limited-4496350234 | D. E. Shaw India Private Limited | Analyst/Senior Analyst - Pricing - Financial Operations
+- [ ] https://in.linkedin.com/jobs/view/it-mis-coordinator-at-neev-4495929804 | Neev | IT- MIS Coordinator
+- [ ] https://in.linkedin.com/jobs/view/senior-associate-fp-a-at-emerald-ai-4496523251 | Emerald AI | Senior Associate, FP&A
 - [ ] https://in.linkedin.com/jobs/view/senior-mis-executive-ai-at-evarastaffing-4486031267 | Evarastaffing | SENIOR MIS EXECUTIVE AI
 - [ ] https://in.linkedin.com/jobs/view/senior-finance-analyst-contract-to-billing-at-jll-4487022743 | JLL | Senior Finance Analyst - Contract to Billing
 - [ ] https://in.linkedin.com/jobs/view/senior-analyst-finance-business-partner-at-mastercard-4481471722 | Mastercard | Senior Analyst, Finance Business Partner
