@@ -3,6 +3,29 @@
 Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 ## Pending
+- [ ] https://in.linkedin.com/jobs/view/commercial-analyst-india-global-travel-retail-at-bacardi-4493664165 | Bacardi | Commercial Analyst India, Global Travel Retail
+- [ ] https://in.linkedin.com/jobs/view/senior-analyst-afr-at-axa-xl-4494621202 | AXA XL | Senior Analyst, AFR
+- [ ] https://in.linkedin.com/jobs/view/senior-financial-planning-manager-sr-fpm-at-vrecruitfirst-4494856706 | VRecruitFirst | Senior Financial Planning Manager (Sr. FPM)
+- [ ] https://in.linkedin.com/jobs/view/senior-finance-manager-at-home-credit-india-4494813573 | Home Credit India | Senior Finance Manager
+- [ ] https://in.linkedin.com/jobs/view/adaptive-planning-specialist-at-telus-digital-4496617118 | TELUS Digital | Adaptive Planning Specialist
+- [ ] https://in.linkedin.com/jobs/view/business-analyst-at-recrew-ai-4496703134 | Recrew AI | Business Analyst
+- [ ] https://in.linkedin.com/jobs/view/equity-analyst-at-investek-4494845059 | InvesTek | Equity Analyst
+- [ ] https://in.linkedin.com/jobs/view/finance-process-ops-analyst-at-accenture-in-india-4496715419 | Accenture in India | Finance Process & Ops Analyst
+- [ ] https://in.linkedin.com/jobs/view/finance-process-ops-analyst-at-accenture-services-pvt-ltd-4496284299 | Accenture services Pvt Ltd | Finance Process & Ops Analyst
+- [ ] https://in.linkedin.com/jobs/view/fp-a-manager-at-pinkerton-comprehensive-risk-management-4497234693 | PINKERTON | Comprehensive Risk Management | FP&A Manager
+- [ ] https://in.linkedin.com/jobs/view/p3-assistant-manager-fp-a-at-payu-4497615974 | PayU | P3 Assistant Manager - FP&A
+- [ ] https://in.linkedin.com/jobs/view/assistant-manager-financial-planning-analysis-5-7-years-night-shifts-3-30pm-to-12-30am-gurgaon-wfo-only-at-wns-4497649099 | WNS | Assistant Manager -Financial Planning & Analysis (5-7 years)- Night Shifts (3:30pm to 12:30am)-Gurgaon (WFO only)
+- [ ] https://in.linkedin.com/jobs/view/business-finance-manager-digital-business-at-errikos-4495140135 | Errikos | Business Finance Manager-Digital Business
+- [ ] https://in.linkedin.com/jobs/view/ba-sr-business-analyst-capital-markets-sql-regulatory-reporting-at-epam-systems-4496948035 | EPAM Systems | BA / Sr. Business Analyst - Capital Markets, SQL, Regulatory Reporting
+- [ ] https://in.linkedin.com/jobs/view/mis-coordinator-at-jll-4497632960 | JLL | MIS Coordinator
+- [ ] https://in.linkedin.com/jobs/view/financial-analyst-at-syneos-health-4497251677 | Syneos Health | Financial Analyst
+- [ ] https://in.linkedin.com/jobs/view/specialised-financial-reporting-expert-at-hsbc-4497298457 | HSBC | Specialised Financial Reporting Expert
+- [ ] https://in.linkedin.com/jobs/view/business-analyst-at-hewlett-packard-enterprise-4497635556 | Hewlett Packard Enterprise | Business Analyst
+- [ ] https://in.linkedin.com/jobs/view/team-lead-financial-planning-analysis-704151-at-ihg-hotels-resorts-4495453674 | IHG Hotels & Resorts | Team Lead Financial Planning & Analysis (704151)
+- [ ] https://in.linkedin.com/jobs/view/associate-fp-a-analyst-at-boeing-4495452658 | Boeing | Associate FP&A Analyst
+- [ ] https://in.linkedin.com/jobs/view/senior-business-systems-analyst-at-pfi-innovation-centre-india-4498243803 | PFI Innovation Centre India | Senior Business Systems Analyst
+- [ ] https://in.linkedin.com/jobs/view/financial-analyst-at-decipher-financials-4497116453 | Decipher Financials | Financial Analyst
+- [ ] https://in.linkedin.com/jobs/view/manager-business-finance-at-urban-company-4495453948 | Urban Company | Manager- Business Finance
 - [ ] https://in.linkedin.com/jobs/view/consultant-%E2%80%93-planning-and-finance-management-technical-support-unit-at-path-4455705978 | PATH | Consultant – Planning and Finance Management, Technical Support Unit
 - [ ] https://in.linkedin.com/jobs/view/business-finance-manager-at-otavo-ai-4496026572 | Otavo.ai | Business Finance Manager
 - [ ] https://in.linkedin.com/jobs/view/solution-intelligence-analyst-%C2%A0banking-deposits-sql-python-at-mantriai-4496028364 | MantriAI | Solution Intelligence Analyst- Banking (Deposits, SQL & Python)
