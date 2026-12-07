@@ -3,6 +3,10 @@
 Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 ## Pending
+- [ ] https://in.linkedin.com/jobs/view/financial-analyst-accounting-at-input-zero-technologies-4496372750 | Input Zero Technologies | Financial Analyst - Accounting
+- [ ] https://in.linkedin.com/jobs/view/team-leader-business-planning-systems-at-niit-4498524342 | NIIT | TEAM LEADER-BUSINESS PLANNING & SYSTEMS
+- [ ] https://in.linkedin.com/jobs/view/business-analyst-ii-at-alight-solutions-4495793765 | Alight Solutions | Business Analyst II
+- [ ] https://in.linkedin.com/jobs/view/manager-strategic-planning-business-excellence-at-manikaran-power-limited-4498297165 | Manikaran Power Limited | Manager Strategic Planning & Business Excellence
 - [ ] https://in.linkedin.com/jobs/view/commercial-analyst-india-global-travel-retail-at-bacardi-4493664165 | Bacardi | Commercial Analyst India, Global Travel Retail
 - [ ] https://in.linkedin.com/jobs/view/senior-analyst-afr-at-axa-xl-4494621202 | AXA XL | Senior Analyst, AFR
 - [ ] https://in.linkedin.com/jobs/view/senior-financial-planning-manager-sr-fpm-at-vrecruitfirst-4494856706 | VRecruitFirst | Senior Financial Planning Manager (Sr. FPM)
