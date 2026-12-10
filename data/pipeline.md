@@ -3,6 +3,21 @@
 Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 ## Pending
+- [ ] https://in.linkedin.com/jobs/view/financial-planning-analyst-at-gartner-4491446178 | Gartner | Financial Planning Analyst
+- [ ] https://in.linkedin.com/jobs/view/senior-finance-analyst-global-record-to-report-at-boston-consulting-group-bcg-4493756973 | Boston Consulting Group (BCG) | Senior Finance Analyst-Global Record to Report
+- [ ] https://in.linkedin.com/jobs/view/corporate-finance-am-senior-analyst-at-smartworks-4497394417 | Smartworks | Corporate Finance (AM/Senior Analyst)
+- [ ] https://in.linkedin.com/jobs/view/manager-financial-planning-and-analysis-fp-a-at-fidelity-international-4499296942 | Fidelity International | Manager - Financial Planning and Analysis (FP&A)
+- [ ] https://in.linkedin.com/jobs/view/manager-pmo-reporting-analyst-at-sbi-card-4499252016 | SBI Card | Manager - PMO Reporting Analyst
+- [ ] https://in.linkedin.com/jobs/view/sr-business-analyst-ceo-office-strategy-transformation-at-people-konnect-4496420883 | People Konnect | Sr. Business Analyst - CEO Office - Strategy & Transformation
+- [ ] https://in.linkedin.com/jobs/view/business-analyst-at-hsbc-4499858781 | HSBC | Business Analyst
+- [ ] https://in.linkedin.com/jobs/view/senior-analyst-financial-planning-analysis-at-mastercard-4477377711 | Mastercard | Senior Analyst, Financial Planning & Analysis
+- [ ] https://in.linkedin.com/jobs/view/manager-management-reporting-at-hsbc-4500283459 | HSBC | Manager, Management Reporting
+- [ ] https://in.linkedin.com/jobs/view/trade-transaction-reporting-analyst-regulatory-reporting-at-s-p-global-4499327900 | S&P Global | Trade & Transaction Reporting Analyst (Regulatory Reporting)
+- [ ] https://in.linkedin.com/jobs/view/data-reporting-analyst-at-hilti-india-4497953264 | Hilti India | Data Reporting Analyst
+- [ ] https://in.linkedin.com/jobs/view/senior-analyst-control-management-at-american-express-4499064737 | American Express | Senior Analyst-Control Management
+- [ ] https://in.linkedin.com/jobs/view/i-f-decision-sci-practitioner-analyst-data-analytics-3-5-yrs-at-archer-4499327017 | Archer | I&F Decision Sci Practitioner Analyst (Data Analytics, 3-5 yrs)
+- [ ] https://in.linkedin.com/jobs/view/beo-financial-analyst-at-bechtel-corporation-4499092692 | Bechtel Corporation | BEO - Financial Analyst
+- [ ] https://in.linkedin.com/jobs/view/sr-managerfinancial-planning-analysis-ca-at-edinburgh-4497914850 | Edinburgh | Sr. ManagerFinancial Planning & Analysis ( CA)
 - [ ] https://in.linkedin.com/jobs/view/financial-analyst-accounting-at-input-zero-technologies-4496372750 | Input Zero Technologies | Financial Analyst - Accounting
 - [ ] https://in.linkedin.com/jobs/view/team-leader-business-planning-systems-at-niit-4498524342 | NIIT | TEAM LEADER-BUSINESS PLANNING & SYSTEMS
 - [ ] https://in.linkedin.com/jobs/view/business-analyst-ii-at-alight-solutions-4495793765 | Alight Solutions | Business Analyst II
