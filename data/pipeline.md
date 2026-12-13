@@ -3,6 +3,18 @@
 Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 ## Pending
+- [ ] https://in.linkedin.com/jobs/view/senior-analyst-strategy-consulting-mena-at-jll-4492011961 | JLL | Senior Analyst - Strategy Consulting (MENA)
+- [ ] https://in.linkedin.com/jobs/view/manager-business-analyst-investment-management-portfolio-management-front-office-at-fidelity-international-4495806615 | Fidelity International | Manager - Business Analyst - Investment Management/Portfolio Management/Front Office
+- [ ] https://in.linkedin.com/jobs/view/investment-analyst-at-holland-advisors-4499816586 | Holland Advisors | Investment Analyst
+- [ ] https://in.linkedin.com/jobs/view/senior-business-analyst-at-tazapay-4499700219 | Tazapay | Senior Business Analyst
+- [ ] https://in.linkedin.com/jobs/view/sr-financial-analyst-at-wabtec-corporation-4500697705 | Wabtec Corporation | Sr. Financial Analyst
+- [ ] https://in.linkedin.com/jobs/view/qualified-ca-sr-manager-fpa-thermal-power-at-edinburgh-4498379712 | Edinburgh | Qualified CA-Sr. Manager FPA ( Thermal Power)
+- [ ] https://in.linkedin.com/jobs/view/manager-mis-finance-at-awfis-space-solutions-limited-4498789258 | Awfis Space Solutions Limited | Manager - MIS (Finance )
+- [ ] https://in.linkedin.com/jobs/view/finance-business-partner-at-career-crafterz-4501307887 | Career Crafterz | Finance Business Partner
+- [ ] https://in.linkedin.com/jobs/view/sr-business-systems-analyst-at-moody-s-corporation-4501342616 | Moody's Corporation | Sr Business Systems Analyst
+- [ ] https://in.linkedin.com/jobs/view/senior-analyst-data-science-at-american-express-4500147178 | American Express | Senior Analyst-Data Science
+- [ ] https://in.linkedin.com/jobs/view/senior-finance-manager-at-maharaja-white-line-industries-private-limited-4500134004 | Maharaja White Line Industries Private Limited | Senior Finance Manager
+- [ ] https://in.linkedin.com/jobs/view/executive-fp-a-at-macquarie-group-4499527664 | Macquarie Group | Executive - FP&A
 - [ ] https://in.linkedin.com/jobs/view/financial-planning-analyst-at-gartner-4491446178 | Gartner | Financial Planning Analyst
 - [ ] https://in.linkedin.com/jobs/view/senior-finance-analyst-global-record-to-report-at-boston-consulting-group-bcg-4493756973 | Boston Consulting Group (BCG) | Senior Finance Analyst-Global Record to Report
 - [ ] https://in.linkedin.com/jobs/view/corporate-finance-am-senior-analyst-at-smartworks-4497394417 | Smartworks | Corporate Finance (AM/Senior Analyst)
