@@ -3,6 +3,26 @@
 Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 ## Pending
+- [ ] https://in.linkedin.com/jobs/view/gn-i-e-banking-payments-analyst-at-accenture-in-india-4493664567 | Accenture in India | GN-I&E-Banking-Payments-Analyst
+- [ ] https://in.linkedin.com/jobs/view/fp-a-analyst-at-gates-corporation-4499954951 | Gates Corporation | FP&A Analyst
+- [ ] https://in.linkedin.com/jobs/view/assistant-manager-fp-a-at-sentiss-pharma-pvt-ltd-4499949247 | Sentiss Pharma Pvt. Ltd. | Assistant Manager - FP&A
+- [ ] https://in.linkedin.com/jobs/view/record-to-report-ops-senior-analyst-at-accenture-in-india-4501910622 | Accenture in India | Record to Report Ops Senior Analyst
+- [ ] https://in.linkedin.com/jobs/view/business-analyst-ii-at-american-express-4501206859 | American Express | Business Analyst II
+- [ ] https://in.linkedin.com/jobs/view/finance-senior-analyst-global-rtr-process-at-boston-consulting-group-bcg-4500986385 | Boston Consulting Group (BCG) | Finance Senior Analyst - Global RTR Process
+- [ ] https://in.linkedin.com/jobs/view/senior-portfolio-analyst-at-client-associates-4500946667 | Client Associates | Senior Portfolio Analyst
+- [ ] https://in.linkedin.com/jobs/view/finance-business-partner-prs-at-haleon-4501430665 | Haleon | Finance Business Partner - PRS
+- [ ] https://in.linkedin.com/jobs/view/manager-business-analyst-pmo-at-max-healthcare-4500383355 | Max Healthcare | Manager - Business Analyst & PMO
+- [ ] https://in.linkedin.com/jobs/view/senior-mis-executive-ai-at-evarastaffing-4501452025 | Evarastaffing | SENIOR MIS EXECUTIVE (AI)
+- [ ] https://in.linkedin.com/jobs/view/analyst-operations-at-american-express-4501471671 | American Express | Analyst-Operations
+- [ ] https://in.linkedin.com/jobs/view/analyst-wfm-reporting-at-concentrix-4500759221 | Concentrix | Analyst, WFM Reporting
+- [ ] https://in.linkedin.com/jobs/view/senior-analyst-operations-performance-analytics-at-united-airlines-india-knowledge-center-4502286229 | United Airlines India Knowledge Center | Senior Analyst - Operations Performance & Analytics
+- [ ] https://in.linkedin.com/jobs/view/analyst-claims-at-axa-xl-4502714084 | AXA XL | Analyst, Claims
+- [ ] https://in.linkedin.com/jobs/view/analyst-planning-data-reporting-at-crocs-inc-4500751221 | Crocs, Inc. | Analyst - Planning Data & Reporting
+- [ ] https://in.linkedin.com/jobs/view/analyst-control-mangement-at-american-express-4501479357 | American Express | Analyst-Control Mangement
+- [ ] https://in.linkedin.com/jobs/view/qualified-ca-max-2-attempts-sr-manager-fpa-at-edinburgh-4500717857 | Edinburgh | Qualified CA ( Max 2 attempts) Sr Manager FPA
+- [ ] https://in.linkedin.com/jobs/view/lead-business-analyst-at-ameriprise-financial-services-llc-4502710611 | Ameriprise Financial Services, LLC | Lead Business Analyst
+- [ ] https://in.linkedin.com/jobs/view/gn-i-e-banking-payments-analyst-at-accenture-services-pvt-ltd-4501457577 | Accenture services Pvt Ltd | GN-I&E-Banking-Payments-Analyst
+- [ ] https://in.linkedin.com/jobs/view/senior-investment-analyst-at-planify-capital-limited-4501466698 | Planify Capital Limited | Senior Investment Analyst
 - [ ] https://in.linkedin.com/jobs/view/senior-analyst-strategy-consulting-mena-at-jll-4492011961 | JLL | Senior Analyst - Strategy Consulting (MENA)
 - [ ] https://in.linkedin.com/jobs/view/manager-business-analyst-investment-management-portfolio-management-front-office-at-fidelity-international-4495806615 | Fidelity International | Manager - Business Analyst - Investment Management/Portfolio Management/Front Office
 - [ ] https://in.linkedin.com/jobs/view/investment-analyst-at-holland-advisors-4499816586 | Holland Advisors | Investment Analyst
