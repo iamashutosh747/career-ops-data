@@ -3,6 +3,23 @@
 Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 ## Pending
+- [ ] https://in.linkedin.com/jobs/view/fp-a-lead-business-partnering-at-rockwell-automation-4489176356 | Rockwell Automation | FP&A Lead-Business Partnering
+- [ ] https://in.linkedin.com/jobs/view/senior-analyst-research-consulting-india-at-jll-4498582343 | JLL | Senior Analyst - Research & Consulting (India)
+- [ ] https://in.linkedin.com/jobs/view/senior-analyst-deal-management-at-mastercard-4499158214 | Mastercard | Senior Analyst - Deal Management
+- [ ] https://in.linkedin.com/jobs/view/ppk-senior-analyst-at-bain-company-4492292333 | Bain & Company | PPK - Senior Analyst
+- [ ] https://in.linkedin.com/jobs/view/analyst-valuation-services-at-kroll-4475240599 | Kroll | Analyst, Valuation Services
+- [ ] https://in.linkedin.com/jobs/view/financial-analyst-reg-reporting-change-management-at-american-express-4502133146 | American Express | Financial Analyst- Reg Reporting (Change Management)
+- [ ] https://in.linkedin.com/jobs/view/financial-business-analyst-at-hero-education-4501138937 | Hero Education | Financial Business Analyst
+- [ ] https://in.linkedin.com/jobs/view/global-l-d-planning-analytics-senior-analyst-at-boston-consulting-group-bcg-4502446840 | Boston Consulting Group (BCG) | Global L&D Planning & Analytics Senior Analyst
+- [ ] https://in.linkedin.com/jobs/view/fp-a-analyst-at-signify-4503748290 | Signify | FP&A Analyst
+- [ ] https://in.linkedin.com/jobs/view/analyst-ao-business-strategy-insight-at-united-airlines-india-knowledge-center-4503491118 | United Airlines India Knowledge Center | Analyst - AO Business Strategy & Insight
+- [ ] https://in.linkedin.com/jobs/view/business-analyst-in-gurgaon-at-fin-maverick-4503292733 | Fin Maverick | Business Analyst in Gurgaon
+- [ ] https://in.linkedin.com/jobs/view/senior-analyst-international-investment-optimization-and-measurement-analytics-at-american-express-4502402451 | American Express | Senior Analyst- International Investment Optimization and Measurement Analytics
+- [ ] https://in.linkedin.com/jobs/view/senior-finance-business-partner-at-fcm-travel-asia-4503983638 | FCM Travel Asia | Senior Finance Business Partner
+- [ ] https://in.linkedin.com/jobs/view/analyst-reporting-insights-at-barclays-4502072537 | Barclays | Analyst - Reporting & Insights
+- [ ] https://in.linkedin.com/jobs/view/project-finance-analyst-at-horizon-renewable-power-pvt-ltd-4502089186 | Horizon Renewable Power Pvt. Ltd. | Project Finance Analyst
+- [ ] https://in.linkedin.com/jobs/view/senior-analyst-rtr-at-ramboll-4503983104 | Ramboll | Senior Analyst - RTR
+- [ ] https://in.linkedin.com/jobs/view/mis-executive-at-sweco-4502515422 | Sweco | MIS Executive
 - [ ] https://in.linkedin.com/jobs/view/gn-i-e-banking-payments-analyst-at-accenture-in-india-4493664567 | Accenture in India | GN-I&E-Banking-Payments-Analyst
 - [ ] https://in.linkedin.com/jobs/view/fp-a-analyst-at-gates-corporation-4499954951 | Gates Corporation | FP&A Analyst
 - [ ] https://in.linkedin.com/jobs/view/assistant-manager-fp-a-at-sentiss-pharma-pvt-ltd-4499949247 | Sentiss Pharma Pvt. Ltd. | Assistant Manager - FP&A
