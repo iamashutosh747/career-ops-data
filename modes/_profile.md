@@ -38,7 +38,7 @@ Use this to frame ALL content:
 
 ## Your Portfolio / Demo
 
-None public yet. Do not reference a portfolio link in applications.
+Portfolio: ashutosh-sharma.com (access code: mistercomet). Four internal tools built as sole builder with AI-assisted development (Claude): DPR receivables ageing report, Coverage toner tracker, CSRC field service scheduling, Task List maker-checker tracker. Always say "AI-assisted" when describing them. Reference the portfolio for roles that value reporting automation, finance systems or BI; skip it for pure FP&A roles unless the JD mentions automation or tooling. The access code is shared only with the application's recipient, never in a public posting.
 
 ## Your Comp Targets
 

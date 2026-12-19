@@ -23,8 +23,8 @@ candidate:
   # is an expected recruiting channel. Omit or leave blank if not applicable.
   wechat: ""
   location: "Kathmandu, Nepal"
-  linkedin: ""
-  portfolio_url: ""
+  linkedin: "linkedin.com/in/ashutosh-sharma-fpna"
+  portfolio_url: "ashutosh-sharma.com"
   github: ""
   twitter: ""
   # Optional profile photo for the PDF CV (opt-in, #264). Leave empty to omit it
@@ -45,6 +45,8 @@ target_roles:
     - "Business Analyst"
     - "Finance Business Partner"
     - "MIS Analyst"
+    - "Finance Data / BI Analyst"
+    - "Finance Systems / Reporting Automation Analyst"
   # Archetypes help the evaluation system score fit
   archetypes:
     - { name: "Senior FP&A", level: "Senior", fit: primary }
@@ -60,10 +62,12 @@ narrative:
     - "Automated SQL-to-web reporting that replaced a daily manual process"
     - "Audit and compliance grounding across 10+ transaction types"
     - "Commercial exposure: export deals and supplier negotiation"
+    - "Builds finance tools himself: SQL, Power Query, Python, Supabase, Next.js (AI-assisted)"
   # Proof points — projects, articles, case studies with measurable impact
   proof_points:
     - { name: "Automated daily reporting portal", url: "", hero_metric: "20+ min daily prep cut to instant access, 3 refreshes a day" }
     - { name: "Management and director reporting", url: "", hero_metric: "20+ reports and dashboards" }
+    - { name: "DPR receivables ageing tool (SQL Server, Supabase, Next.js)", url: "ashutosh-sharma.com", hero_metric: "credit status for about 280 customers from ageing, terms and PDCs" }
     - { name: "Rice export deals", url: "", hero_metric: "INR 4 crore closed" }
   # Optional: dashboard/demo URL with credentials
   # dashboard:
