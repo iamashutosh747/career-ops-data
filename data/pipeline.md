@@ -3,6 +3,16 @@
 Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 ## Pending
+- [ ] https://in.linkedin.com/jobs/view/senior-business-analyst-at-twinline-business-solutions-4500410293 | Twinline Business Solutions | Senior Business Analyst
+- [ ] https://in.linkedin.com/jobs/view/senior-executive-business-finance-at-renew-4502519160 | ReNew | Senior Executive - Business Finance
+- [ ] https://in.linkedin.com/jobs/view/finance-manager-at-storysideup-4503979079 | StorySideUp | Finance Manager
+- [ ] https://in.linkedin.com/jobs/view/record-to-report-ops-senior-analyst-at-accenture-services-pvt-ltd-4503393898 | Accenture services Pvt Ltd | Record to Report Ops Senior Analyst
+- [ ] https://in.linkedin.com/jobs/view/chartered-accountant-ca-%E2%80%93-finance-manager%0A%0A-at-wholeleaf-organics-pvt-ltd-4503654379 | Wholeleaf Organics Pvt. Ltd. | Chartered Accountant (CA) – Finance Manager
+- [ ] https://in.linkedin.com/jobs/view/financial-analyst-at-arise-techglobal-4502837957 | Arise TechGlobal | Financial Analyst
+- [ ] https://in.linkedin.com/jobs/view/financial-analyst-at-rrayze-business-solutions-4504593483 | Rrayze Business Solutions | Financial Analyst
+- [ ] https://in.linkedin.com/jobs/view/financial-analyst-at-cushman-wakefield-4504035633 | Cushman & Wakefield | Financial Analyst
+- [ ] https://in.linkedin.com/jobs/view/associate-manager-business-finance-at-urban-company-4502851279 | Urban Company | Associate Manager- Business Finance
+- [ ] https://in.linkedin.com/jobs/view/business-analyst-at-scoutit-4504085976 | Scoutit | Business Analyst
 - [ ] https://in.linkedin.com/jobs/view/fp-a-lead-business-partnering-at-rockwell-automation-4489176356 | Rockwell Automation | FP&A Lead-Business Partnering
 - [ ] https://in.linkedin.com/jobs/view/senior-analyst-research-consulting-india-at-jll-4498582343 | JLL | Senior Analyst - Research & Consulting (India)
 - [ ] https://in.linkedin.com/jobs/view/senior-analyst-deal-management-at-mastercard-4499158214 | Mastercard | Senior Analyst - Deal Management
