@@ -3,6 +3,16 @@
 Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 ## Pending
+- [ ] https://in.linkedin.com/jobs/view/analyst-sr-analyst-%E2%80%93-leverage-facility-management-at-oxane-partners-4496777513 | Oxane Partners | Analyst/Sr. Analyst – Leverage Facility Management
+- [ ] https://in.linkedin.com/jobs/view/senior-analyst-account-analysis-%E2%80%93-commercial-treasury-billing-at-stratacent-4494843292 | Stratacent | Senior Analyst (Account Analysis – Commercial Treasury Billing)
+- [ ] https://in.linkedin.com/jobs/view/business-analyst-ii-at-alphasense-4476323618 | AlphaSense | Business Analyst II
+- [ ] https://in.linkedin.com/jobs/view/business-analyst-at-rrayze-business-solutions-4504593483 | Rrayze Business Solutions | Business Analyst
+- [ ] https://in.linkedin.com/jobs/view/business-analyst-rcm-at-neolytix-4505406941 | Neolytix | Business Analyst - RCM
+- [ ] https://in.linkedin.com/jobs/view/business-analyst-at-saxo-bank-4504682123 | Saxo Bank | Business Analyst
+- [ ] https://in.linkedin.com/jobs/view/senior-analyst-accounting-at-colt-technology-services-4504659808 | Colt Technology Services | Senior Analyst, Accounting
+- [ ] https://in.linkedin.com/jobs/view/manager-financial-reporting-performance-analytics-at-pernod-ricard-india-4504649361 | Pernod Ricard India | Manager - Financial Reporting & Performance Analytics
+- [ ] https://in.linkedin.com/jobs/view/adviser-planning-analysis-at-rio-tinto-4506146928 | Rio Tinto | Adviser - Planning & Analysis
+- [ ] https://in.linkedin.com/jobs/view/associate-analyst-analytics-at-fidelity-international-4506140599 | Fidelity International | Associate Analyst - Analytics
 - [ ] https://in.linkedin.com/jobs/view/senior-business-analyst-at-twinline-business-solutions-4500410293 | Twinline Business Solutions | Senior Business Analyst
 - [ ] https://in.linkedin.com/jobs/view/senior-executive-business-finance-at-renew-4502519160 | ReNew | Senior Executive - Business Finance
 - [ ] https://in.linkedin.com/jobs/view/finance-manager-at-storysideup-4503979079 | StorySideUp | Finance Manager
