@@ -3,6 +3,11 @@
 Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 ## Pending
+- [ ] https://in.linkedin.com/jobs/view/financial-plan-analysis-analyst-messaging-at-accenture-in-india-4505624189 | Accenture in India | Financial Plan & Analysis Analyst - Messaging
+- [ ] https://in.linkedin.com/jobs/view/commercial-finance-manager-at-whiteslips-job-management-consultants-4506356013 | WhiteSlips Job Management Consultants | Commercial Finance Manager
+- [ ] https://in.linkedin.com/jobs/view/finance-manager-at-radisson-hotel-group-4506392443 | Radisson Hotel Group | Finance Manager
+- [ ] https://in.linkedin.com/jobs/view/financial-plan-analysis-analyst-messaging-at-accenture-services-pvt-ltd-4505508797 | Accenture services Pvt Ltd | Financial Plan & Analysis Analyst - Messaging
+- [ ] https://in.linkedin.com/jobs/view/sr-financial-systems-analyst-at-intact-india-4506630601 | Intact India | Sr Financial Systems Analyst
 - [ ] https://in.linkedin.com/jobs/view/analyst-sr-analyst-%E2%80%93-leverage-facility-management-at-oxane-partners-4496777513 | Oxane Partners | Analyst/Sr. Analyst – Leverage Facility Management
 - [ ] https://in.linkedin.com/jobs/view/senior-analyst-account-analysis-%E2%80%93-commercial-treasury-billing-at-stratacent-4494843292 | Stratacent | Senior Analyst (Account Analysis – Commercial Treasury Billing)
 - [ ] https://in.linkedin.com/jobs/view/business-analyst-ii-at-alphasense-4476323618 | AlphaSense | Business Analyst II
