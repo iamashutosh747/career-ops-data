@@ -3,6 +3,15 @@
 Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 ## Pending
+- [ ] https://in.linkedin.com/jobs/view/finance-planning-analysis-analyst-at-evarastaffing-4505558641 | Evarastaffing | Finance Planning & Analysis Analyst
+- [ ] https://in.linkedin.com/jobs/view/business-finance-analyst-at-ceragon-networks-4507024494 | Ceragon Networks | Business Finance Analyst
+- [ ] https://in.linkedin.com/jobs/view/senior-business-systems-analyst-vermilion-at-ameriprise-financial-services-llc-4507065869 | Ameriprise Financial Services, LLC | Senior Business Systems Analyst-Vermilion
+- [ ] https://in.linkedin.com/jobs/view/lead-fp-a-at-sciometrix-4506529190 | Sciometrix | Lead FP&A
+- [ ] https://in.linkedin.com/jobs/view/sr-manager-business-analyst-at-symbiosis-management-consultants-p-limited-4507345830 | Symbiosis Management Consultants P Limited | Sr. Manager - Business Analyst
+- [ ] https://in.linkedin.com/jobs/view/business-analyst-analytics-go-jc-5218-2026-at-golden-opportunities-4506535755 | Golden Opportunities | Business Analyst ( Analytics ) - GO/JC/5218/2026
+- [ ] https://in.linkedin.com/jobs/view/financial-analyst-fundraiser-at-tnc-aviation-4505865533 | TNC AVIATION | Financial Analyst ( Fundraiser )
+- [ ] https://in.linkedin.com/jobs/view/finance-manager-at-trzy-innovationz-4505351058 | Trzy Innovationz | Finance Manager
+- [ ] https://in.linkedin.com/jobs/view/senior-analyst-business-valuation-j236-at-jobaaj-com-4506524677 | Jobaaj.com | Senior Analyst Business Valuation J236
 - [ ] https://in.linkedin.com/jobs/view/financial-plan-analysis-analyst-messaging-at-accenture-in-india-4505624189 | Accenture in India | Financial Plan & Analysis Analyst - Messaging
 - [ ] https://in.linkedin.com/jobs/view/commercial-finance-manager-at-whiteslips-job-management-consultants-4506356013 | WhiteSlips Job Management Consultants | Commercial Finance Manager
 - [ ] https://in.linkedin.com/jobs/view/finance-manager-at-radisson-hotel-group-4506392443 | Radisson Hotel Group | Finance Manager
