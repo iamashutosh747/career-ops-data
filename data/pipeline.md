@@ -3,6 +3,14 @@
 Paste job URLs below as `- [ ] {url}` then run `/career-ops pipeline`.
 
 ## Pending
+- [ ] https://in.linkedin.com/jobs/view/finance-manager-at-marriott-international-4502200546 | Marriott International | Finance Manager
+- [ ] https://in.linkedin.com/jobs/view/materials-planning-and-inventory-control-at-mccormick-company-4502926442 | McCormick & Company | Materials Planning and Inventory Control
+- [ ] https://in.linkedin.com/jobs/view/gsb-finance-manager-at-boston-consulting-group-bcg-4490618045 | Boston Consulting Group (BCG) | GSB Finance Manager
+- [ ] https://in.linkedin.com/jobs/view/business-analyst-tableau-at-s-p-global-4505812600 | S&P Global | Business Analyst (Tableau)
+- [ ] https://in.linkedin.com/jobs/view/strategy-planning-manager-at-cisco-4507038475 | Cisco | Strategy & Planning Manager
+- [ ] https://in.linkedin.com/jobs/view/corporate-finance-manager-at-prabhatam-group-4506523041 | Prabhatam Group | Corporate Finance Manager
+- [ ] https://in.linkedin.com/jobs/view/finance-manager-gcc-at-cip-fund-solutions-4486990972 | CIP Fund Solutions | Finance Manager, GCC
+- [ ] https://in.linkedin.com/jobs/view/senior-project-accounting-analyst-pmo-at-ramboll-4507590234 | Ramboll | Senior Project Accounting Analyst - PMO
 - [ ] https://in.linkedin.com/jobs/view/finance-planning-analysis-analyst-at-evarastaffing-4505558641 | Evarastaffing | Finance Planning & Analysis Analyst
 - [ ] https://in.linkedin.com/jobs/view/business-finance-analyst-at-ceragon-networks-4507024494 | Ceragon Networks | Business Finance Analyst
 - [ ] https://in.linkedin.com/jobs/view/senior-business-systems-analyst-vermilion-at-ameriprise-financial-services-llc-4507065869 | Ameriprise Financial Services, LLC | Senior Business Systems Analyst-Vermilion
